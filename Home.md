@@ -44,7 +44,7 @@ Layout of the key areas of work that need to be addressed as we progress through
 
 * Assisting with general debugging across the project
 
-* Managing progress toward completion of the paper and final demo
+* Responsible for unit and system integration testing
 
 * Organizing GitHub/codebase and file storage 
 

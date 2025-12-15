@@ -28,8 +28,6 @@ Layout of the key areas of work that need to be addressed as we progress through
 
 * Organizing GitHub/codebase and file storage 
 
-### Reinforcement Learning and Machine Learning Algorithms 
-
 
 **Role:** Simone 
 

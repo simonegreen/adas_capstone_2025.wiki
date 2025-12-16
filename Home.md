@@ -35,7 +35,7 @@ Layout of the key areas of work that need to be addressed as we progress through
 
 **Role:** Abby 
 
-* GPU Lead, responsible for ADaS 2.0 GPU integration and deployment
+* GPU Lead, responsible for ADaS 2.0 GPU integration, deployment and testing
 
 * Assisting with general debugging in other task areas
 

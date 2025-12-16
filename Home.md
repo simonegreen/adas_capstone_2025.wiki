@@ -3,9 +3,22 @@ Here we will outline our project roadmap, related documents, resources, etc.
 
 ## Project Abstract 
 
-The evolution of the cyber threat landscape has led to a dramatic increase in the volume of captured network data, complicating the analytic process of understanding and identifying abnormal instances of traffic. In this project, we aimed to develop an autonomous data scientist capable of dynamically identifying anomalous behavior in network data streams, including artificially generated (e.g. by ChatGPT) and real-world datasets. Utilizing reinforcement learning with unsupervised clustering algorithms, our approach encourages techniques that select relevant features and focus on unusual patterns within data streams, guiding the agent toward better anomaly detection in network traffic. Our work exhibits the utility and efficacy of using an autonomous system to perform the comprehensive process of data analysis. 
+The rapid growth of network traffic and increasing sophistication of cyber threats have created a need for
+anomaly detection systems that are both scalable and adaptive. While prior research proposed many
+individual techniques and advanced algorithms for anomaly detection, these efforts often focus on theoretical
+models rather than integrated pipelines. As a result, existing approaches lack the interactive capabilities
+needed to support real-world intelligence workflows, limiting their ability to keep pace with operational data
+volumes and analytic demands. Meanwhile, recent advances in GPU-accelerated analytics and large language
+models offer new opportunities for systems that combine adaptive detection with practical analysts' usability. ​
 
-After initial implementation of our system using artificial data, we demonstrate how influential features within the data can be employed to maximize the rate of detecting abnormal behaviors. The final application to real-world data, using autonomous feature selection, shows that our method results in optimal anomaly detection rates that minimize false positives when the majority of the data (99%) is non-malicious. 
+We present ADaS 2.0, a GPU-accelerated, LLM-enabled extension of the Autonomous Data Scientist
+framework that integrates anomaly detection, actionable insights, and natural-language interaction within a
+single system. ADaS 2.0 introduces (i) a GPU-enabled backend that accelerates data preprocessing, feature
+selection, and clustering through the RAPIDS AI framework; (ii) an intent-parsing layer that converts free-text
+queries into validated analytic actions using structured schemas; and (iii) a conversational frontend designed
+for accessible, human-centered anomaly exploration. Together, these components form an integrated pipeline
+that reduces computation time, enhances interpretability, and lowers the technical barriers of data-driven
+cybersecurity analysis. ​
 
 ## Project Task Areas
 Layout of the key areas of work that need to be addressed as we progress through our project, as well as roles and responsibilities. These roles highlight the primary responsibility of each task area, but there is also room for each team member to collaborate throughout the project. 
